@@ -1,0 +1,14 @@
+find_facts:
+  description: "Gather what a newcomer needs to know about {topic}: 6 to 8 short points, each with one line saying why it matters. Mark anything you are unsure of with (unsure)."
+  expected_output: "6 to 8 bullet points about {topic}."
+draft_post:
+  description: "Turn the points into a beginner-friendly post on {topic}: a title, a short opening, three ## sections and a closing paragraph, 400 to 600 words in total."
+  expected_output: "A full blog post in Markdown."
+polish_post:
+  description: "Tighten the draft: cut anything the points don't support, make the sections flow, and make sure the post opens with one # title line. Reply with the finished Markdown only."
+  expected_output: "The finished blog post in Markdown."
+  output_file: output/blog_post.md
+promote_post:
+  description: "Write posts to share the finished article: two short posts for X (each under 280 characters) and one LinkedIn post of 80 to 120 words. Put a label above each one."
+  expected_output: "Three labelled social posts in Markdown."
+  output_file: output/social_posts.md
